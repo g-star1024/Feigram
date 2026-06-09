@@ -8,4 +8,4 @@ services:
     env_file:
       - .env
     volumes:
-      - /vol2/1000/feigrame:/data
+      - /vol1/1000/feigrame:/data
