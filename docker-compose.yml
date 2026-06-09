@@ -1,0 +1,11 @@
+services:
+  feigrame:
+    build: .
+    container_name: feigrame
+    restart: unless-stopped
+    ports:
+      - "3088:3088"
+    env_file:
+      - .env
+    volumes:
+      - /vol2/1000/feigrame:/data
