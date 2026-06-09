@@ -1,0 +1,74 @@
+[
+  {
+    "stepTitle": "Feigram 配置",
+    "items": [
+      {
+        "type": "tips",
+        "helpText": "Telegram API Hash 属于敏感信息，只会保存在本机应用配置中。请先在 https://my.telegram.org 的 API development tools 获取。"
+      },
+      {
+        "type": "text",
+        "field": "wizard_app_port",
+        "label": "访问端口",
+        "initValue": "3088",
+        "rules": [
+          {
+            "required": true,
+            "message": "请输入访问端口"
+          }
+        ],
+        "helpText": "安装后通过 http://飞牛IP:端口 访问"
+      },
+      {
+        "type": "text",
+        "field": "wizard_public_base_url",
+        "label": "公开访问地址",
+        "initValue": "http://127.0.0.1:3088",
+        "rules": [
+          {
+            "required": true,
+            "message": "请输入公开访问地址"
+          }
+        ],
+        "helpText": "局域网先填 http://飞牛IP:3088，公网建议使用 HTTPS 域名"
+      },
+      {
+        "type": "text",
+        "field": "wizard_app_password",
+        "label": "应用访问密码",
+        "initValue": "",
+        "rules": [
+          {
+            "required": true,
+            "message": "请输入应用访问密码"
+          }
+        ],
+        "helpText": "用于保护 Web 入口，公网访问时请使用强密码"
+      },
+      {
+        "type": "text",
+        "field": "wizard_telegram_api_id",
+        "label": "Telegram API ID",
+        "initValue": "340389518",
+        "rules": [
+          {
+            "required": true,
+            "message": "请输入 Telegram API ID"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "field": "wizard_telegram_api_hash",
+        "label": "Telegram API Hash",
+        "initValue": "",
+        "rules": [
+          {
+            "required": true,
+            "message": "请输入 Telegram API Hash"
+          }
+        ]
+      }
+    ]
+  }
+]

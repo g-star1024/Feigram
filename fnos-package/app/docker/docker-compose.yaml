@@ -1,0 +1,18 @@
+services:
+  feigram:
+    build: ./feigram
+    image: feigram:0.1.1
+    container_name: feigram
+    restart: unless-stopped
+    ports:
+      - "${wizard_app_port}:3088"
+    environment:
+      APP_PORT: "3088"
+      APP_PASSWORD: "${wizard_app_password}"
+      PUBLIC_BASE_URL: "${wizard_public_base_url}"
+      TELEGRAM_API_ID: "${wizard_telegram_api_id}"
+      TELEGRAM_API_HASH: "${wizard_telegram_api_hash}"
+      DATA_DIR: "/data"
+      DOWNLOAD_DIR: "/data/downloads"
+    volumes:
+      - "/${TRIM_APPDEST_VOL}/@appshare/feigram:/data"

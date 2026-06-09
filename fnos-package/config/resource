@@ -1,0 +1,22 @@
+{
+  "docker-project": {
+    "projects": [
+      {
+        "name": "feigram",
+        "path": "docker"
+      }
+    ]
+  },
+  "data-share": {
+    "shares": [
+      {
+        "name": "feigram",
+        "permission": {
+          "rw": [
+            "feigram"
+          ]
+        }
+      }
+    ]
+  }
+}

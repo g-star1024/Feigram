@@ -7,10 +7,10 @@ The canonical package builder is expected to run in GitHub Actions. The workflow
 - Docker image: `ghcr.io/g-star1024/feigram:latest`
 - Package artifact: `feigram-0.1.0.fpk`
 
-If the community `fnpack` binary is available in the build environment, the workflow uses it. If it is not available, the workflow creates a deterministic fallback `.fpk` archive that contains:
+The package is generated with the fnOS-compatible archive layout:
 
-- `manifest.json`
-- `docker-compose.yml`
-- `README.md`
+- top-level `manifest`
+- top-level `cmd`, `wizard`, `config`, and icon files
+- nested `app.tgz` containing `docker`, `ui`, and `config`
 
-That fallback is useful for inspection and future fnOS packaging adjustment, but final installation should be verified on fnOS.
+The Docker application builds Feigram locally during installation from the source files embedded in the FPK.

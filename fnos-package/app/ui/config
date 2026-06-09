@@ -1,0 +1,13 @@
+{
+  ".url": {
+    "feigram.proxy.Application": {
+      "title": "Feigram",
+      "icon": "images/icon_{0}.png",
+      "type": "iframe",
+      "protocol": "http",
+      "port": "",
+      "url": "/cgi/ThirdParty/feigram/proxy.cgi/",
+      "allUsers": true
+    }
+  }
+}

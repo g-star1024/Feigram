@@ -1,0 +1,15 @@
+appname=feigram
+version=0.1.1
+display_name=Feigram
+desc="""<p><strong>Feigram</strong> 是一个面向飞牛 OS 的 Telegram Web 客户端，支持多账号、会话列表、消息查看、发送文本、媒体下载、暗黑模式和浏览器通知。</p><p>首次安装需要填写 Telegram API Hash。API ID 已按当前开发账号预设。</p>"""
+platform=all
+source=thirdparty
+maintainer=g-star1024
+maintainer_url=https://github.com/g-star1024/Feigram
+distributor=g-star1024
+distributor_url=https://github.com/g-star1024/Feigram
+desktop_uidir=ui
+desktop_applaunchname=feigram.proxy.Application
+service_port=3088
+checkport=true
+changelog=修正 FPK 包结构，使用飞牛兼容的 manifest/cmd/wizard/app.tgz 格式。
